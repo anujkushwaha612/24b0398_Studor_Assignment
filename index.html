@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Logger</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Activity Logger</h1>
+        <form id="form">
+            <input type="text" id="name" placeholder="Activity to do(e.g Attend class)" required>
+            <select id="category" required>
+                <option value="" disabled hidden selected>Select Category</option>
+                <option value="Academic">Academic</option>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Miscellaneous">Miscellaneous</option>
+            </select>
+            <input type="date" id="date" required>
+            <button type="submit">Log Activity</button>
+        </form>
+        <hr>
+
+        <div class="filter">
+            <label for="filter-category">Filter By Category:</label>
+            <select id="filter-category">
+                <option value="all">All</option>
+                <option value="Academic">Academic</option>
+                <option value="Technical">Technical</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Sports">Sports</option>
+                <option value="Miscellaneous">Miscellaneous</option>
+            </select>
+        </div>
+        <div id="activity-log">
+            <p>No activities logged yet. Add one above!</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
